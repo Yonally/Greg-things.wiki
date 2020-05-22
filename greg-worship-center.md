@@ -1,1 +1,1 @@
-Welcome to the Greg-things wiki! We come here to die.
+war sihp se entr fuhr gerhgh
