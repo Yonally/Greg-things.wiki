@@ -1,4 +1,4 @@
-DO IT NOW
+DO IT NOW, IF YOU DON'T YOU WILL CEASE
 
 
--XOXO,yon
+-XOXO, yon 
